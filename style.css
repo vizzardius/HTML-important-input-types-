@@ -1,0 +1,24 @@
+*{
+   background-color: blueviolet;
+   color: white;
+   text-align: center;
+}
+.header-text{
+   font-size: 36px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   text-align: center;
+}
+.input-types{
+   font-size: 20px;
+   text-align: center;
+   text-transform: uppercase;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   color: white;
+}
+input{
+   border: white 1px solid;
+}
+hr{
+   border: 5px solid;
+}
+
